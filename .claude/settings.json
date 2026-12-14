@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "additionalDirectories": [
+      "/home/alex/Projects/SoulFire",
+      "/home/alex/Projects/SoulFireClient",
+      "/home/alex/Projects/soulfiremc.com",
+      "/home/alex/Projects/SoulFirePluginExample",
+      "/home/alex/Projects/steward"
+    ],
+    "ask": [
+      "mcp__support-discord__reply",
+      "mcp__support-discord__set_tags"
+    ]
+  }
+}
