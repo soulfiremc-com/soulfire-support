@@ -35,6 +35,26 @@ Jarvis already runs in the forum. It joins new posts, uploads attachments
 to pastes.dev, runs automatic log checks, and posts the docs link. Read what
 Jarvis posted in a thread before you reply, and do not repeat it.
 
+### Channels
+
+Besides the forum, these channels are in scope.
+
+Triage them in each support session:
+
+| Channel | ID | Why |
+| --- | --- | --- |
+| #support-bot | `1500212103473139802` | Users ask Jarvis's AI directly. Check for wrong answers, internal errors and questions nobody answered. |
+
+Read-only references. Read them for context, but do not triage or reply there:
+
+| Channel | ID | Use |
+| --- | --- | --- |
+| #chat | `739784741720686625` | Mostly social. Scan it for bug reports and error messages only; do not triage general chat. |
+| #news | `739786323933659166` | Release roundups and feature launches. |
+| #soulfire-plugins | `1556728663955742800` | Community plugins. Only for plugin installation questions. |
+
+All other channels are out of scope. Never post in #interesting-chat (`1557703641152888852`): it is a spam-bot trap that bans anyone who writes there. The bot cannot see the priority support ticket channels.
+
 ### Access
 
 Discord access goes through the `discord` MCP server

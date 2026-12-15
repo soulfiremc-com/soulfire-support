@@ -1,6 +1,6 @@
 ---
 name: support-triage
-description: Build the queue of open SoulFire support forum posts at the start of a support session. Use when asked to go through, check, or triage the support forum.
+description: Build the queue of open SoulFire support forum posts and channel questions at the start of a support session. Use when asked to go through, check, or triage the support forum.
 ---
 
 # Support triage
@@ -20,9 +20,13 @@ description: Build the queue of open SoulFire support forum posts at the start o
      probably a GitHub issue.
    - **Off-topic or priority support**: not a SoulFire problem, or should go
      to priority support.
-3. Show Alex a table, oldest first: post title, author, age, state, one-line
+3. Read the triage channels listed in `AGENTS.md` (`#support-bot`) back to the last
+   session, or 7 days if you do not know when that was. List user questions
+   and bug reports that got no answer from staff, and Jarvis answers that are
+   wrong or outdated. Treat each as a queue item with the same states.
+4. Show Alex a table, oldest first: post title or channel message link, author, age, state, one-line
    summary, and suggested action.
-4. Wait for Alex to pick the order or approve the queue. Then handle posts one at
+5. Wait for Alex to pick the order or approve the queue. Then handle posts one at
    a time with `read-logs`, `investigate-issue` and `support-reply`.
 
 Keep the table short. Do not draft replies during triage.
