@@ -9,13 +9,14 @@ SoulFire is a Minecraft bot platform. Its bots run Minecraft's own client code, 
 
 ## Known issues
 
-Read `knowledge/known-issues.md` first. It has confirmed recurring problems and
-their fixes.
+Read `knowledge/known-issues.md` first. Match the user's versions to the
+entry's "Use when" condition. Check the release tag for the affected component
+before reusing a workaround. A server release cannot add a desktop control.
 
 ## Code map (`/home/alex/Projects/SoulFire`)
 
 - `mod/`: Fabric-based bot logic, mixins and resources.
-- `shared/`: shared utilities.
+- `mod/src/main/java/com/soulfiremc/shared/`: shared utilities.
 - `proto/`: protocol definitions between server and client.
 - `launcher/`, `client-launcher/`, `dedicated-launcher/`, `j8-launcher/`: how SoulFire starts in each mode.
 - `sdk/`: scripting and automation SDK.
@@ -23,12 +24,20 @@ their fixes.
 
 Verify this map against the code before you rely on it. Update it when it is wrong.
 
+## Desktop startup
+
+In `SoulFireClient`, compare `locales/en-US/login.json` with the user's
+desktop release. Check `src/components/launcher/integrated-startup.ts` for
+the current startup sequence and `electron/native/integrated-server.ts` for
+download and reset behavior. Inspect older tags separately if files moved.
+
 ## Docs map
 
 - `content/docs/(main)/start-here/`: installation and first steps.
 - `content/docs/(main)/troubleshooting/`: accounts and authentication, cannot connect or times out, dedicated server and Docker, proxies, scripts and automation.
 - `content/docs/(main)/how-to/`, `reference/`, `concepts/`, `server/`, `(automation)/`: guides and reference.
-- Ignore translated files (`*.de.mdx`, `*.pl.mdx`). The English file is the source.
+- Start with the English file. When editing the docs, check the German,
+  Polish and Russian versions too. Use the public guide URL in replies.
 
 ## Automatic checks
 

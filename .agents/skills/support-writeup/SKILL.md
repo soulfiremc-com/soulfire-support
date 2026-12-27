@@ -12,6 +12,15 @@ Decide what the case needs. One case can need more than one.
 Add an entry to `knowledge/known-issues.md` when the problem can come up again.
 Use the format in that file. Include the symptom as users describe it, the exact
 log text if any, the cause, the fix, and the source (thread, issue, release).
+Match the desktop or server version to one current guide or the first release
+that includes the fix. Record the last affected version if known. Treat a
+merged change without a release as unreleased, and distinguish a code fix
+from a user confirming recovery.
+
+For startup failures, use the matching row in the desktop startup table.
+Retire old instructions when the reported build includes the fix. If a
+current build still fails, collect a fresh reproduction and the first
+redacted error. Keep unresolved cases available for review.
 
 ## Docs change
 
