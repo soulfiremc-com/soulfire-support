@@ -24,6 +24,19 @@ unreleased desktop changes on `main`. Ask for the OS, both versions, the
 last visible step and the first error under **Show server output**. Keep
 the support code if one is visible. Remove private details from every excerpt.
 
+Ask which screen the person sees. Desktop 2.10.9 has two paths.
+
+- On [first launch](https://soulfiremc.com/docs/start-here/gui-mode#1-start-soulfire),
+  **Automate gameplay** selects a goal. **Use a server on this computer**
+  fills in the address of a Minecraft server the user already runs.
+- At the [launcher](https://soulfiremc.com/docs/start-here/gui-mode#2-create-a-project),
+  **Run on this computer** selects a local SoulFire server. **Start local server**
+  starts that process. If the person sees **Projects**, open the existing project.
+
+After **Start 1 bot**, [check the Minecraft player list](https://soulfiremc.com/docs/start-here/gui-mode#6-start-the-bot).
+If the bot is missing, ask for the disconnect reason in **Overview** before
+suggesting a restart or another project.
+
 Desktop 2.10.9 can show `Fetching JVM data...`. Use **Try again** after a
 connection problem. Newer builds can show a step and **Resume download**.
 Use the words on the user's screen. Do not promise that a newer server
