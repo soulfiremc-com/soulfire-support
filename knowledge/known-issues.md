@@ -42,6 +42,20 @@ connection problem. Newer builds can show a step and **Resume download**.
 Use the words on the user's screen. Do not promise that a newer server
 adds controls to an older desktop app.
 
+On Windows, check which installer the person used. The ARM64 build of
+desktop 2.10.9 requests a Java 25 runtime that is missing from its provider.
+A new local server can stop at `Fetching JVM data...` with
+`JVM metadata was incomplete`. See the [Windows ARM64 options](https://soulfiremc.com/docs/start-here/windows#windows-arm64).
+A person with access to a running SoulFire server can choose **Use another
+SoulFire server**. A new Windows 11 installation can try the x64 build
+under emulation. Keep existing project data in place.
+
+See `electron/native/integrated-server.ts:701-715` in 2.10.9. The
+[native runtime fix on `main`](https://github.com/soulfiremc-com/SoulFireClient/commit/59ee9c2dd53f3e5860f61f60cd6d2588f9c82db1)
+uses a different provider for that build. Check the installed version before
+recommending an update. A Windows error without the architecture or the
+failed step does not identify this problem.
+
 | Last step or symptom | What to check first |
 | --- | --- |
 | Stop the previous server | Close the other app window. Use [port in use](https://soulfiremc.com/docs/troubleshooting/launcher#port-in-use) only when the error names a busy port. |
